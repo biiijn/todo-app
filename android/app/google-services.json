@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "639304670665",
+    "project_id": "todo-app-af8e0",
+    "storage_bucket": "todo-app-af8e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:639304670665:android:0b1c388127cfd6400d9c18",
+        "android_client_info": {
+          "package_name": "com.example.todo_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "639304670665-rd3nfamn9vrn32n764mlkerv1iaeuk2h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.todo_app",
+            "certificate_hash": "a0fbedf90d428c8f38ee2dd65ca16cde413c87d9"
+          }
+        },
+        {
+          "client_id": "639304670665-snl18evlqnsmbqr5uc4d0ttl3f1nifma.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDO8N3GZqxNmVWf6kboA-NX80pgdo7v3vs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "639304670665-snl18evlqnsmbqr5uc4d0ttl3f1nifma.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "639304670665-oa60eqbml13n536qkvt8mnc4rv8nvcm4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.todoApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
